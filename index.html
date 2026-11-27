@@ -1,0 +1,732 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<title>Portafolio Analógica III · Natalia Ardila Valderrama</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+:root{
+  --bg:#EDF2F9; --surface:#FFFFFF; --surface-2:#E2EAF6; --ink:#14233B; --muted:#4D5E79; --line:#CBD6E8;
+  --blue:#1F5FD1; --blue-ink:#1750B4; --blue-soft:#DCE8FB;
+  --amber:#C98A1B; --amber-ink:#8A5A05; --amber-soft:#F7E8C8;
+  --teal:#0E8F7E; --teal-ink:#0A6C5E; --teal-soft:#D0EFE9;
+  --rose:#D43F6E; --rose-ink:#B02655; --rose-soft:#F8DAE5;
+  --scope-bg:#07111F; --scope-fg:#EAF1FF; --scope-muted:#A3B8DC; --scope-grid:rgba(110,160,255,.16);
+  --scope-blue:#5B9BFF; --scope-amber:#F2B544;
+  --f-display:'Space Grotesk',system-ui,sans-serif; --f-body:'Inter',system-ui,sans-serif; --f-mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0A1325; --surface:#111E37; --surface-2:#182A4B; --ink:#E7EEFA; --muted:#9FB2D2; --line:#24365A;
+    --blue:#5B9BFF; --blue-ink:#9CC1FF; --blue-soft:#13264A;
+    --amber:#F2B544; --amber-ink:#F5C970; --amber-soft:#35290F;
+    --teal:#3FD0BC; --teal-ink:#7BE3D4; --teal-soft:#0E3433;
+    --rose:#FF6B97; --rose-ink:#FF9DB9; --rose-soft:#3B1829;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0A1325; --surface:#111E37; --surface-2:#182A4B; --ink:#E7EEFA; --muted:#9FB2D2; --line:#24365A;
+  --blue:#5B9BFF; --blue-ink:#9CC1FF; --blue-soft:#13264A;
+  --amber:#F2B544; --amber-ink:#F5C970; --amber-soft:#35290F;
+  --teal:#3FD0BC; --teal-ink:#7BE3D4; --teal-soft:#0E3433;
+  --rose:#FF6B97; --rose-ink:#FF9DB9; --rose-soft:#3B1829;
+  color-scheme:dark;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:auto}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{
+  margin:0; background-color:var(--bg); color:var(--ink);
+  background-image:radial-gradient(color-mix(in srgb,var(--line) 75%,transparent) 1px,transparent 1.3px);
+  background-size:26px 26px;
+  font:400 1.0625rem/1.65 var(--f-body);
+  padding-block:12px 0;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
+.wrap{max-width:1120px;margin-inline:auto}
+h1,h2,h3{font-family:var(--f-display);margin:0;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0}
+a{color:inherit}
+sub{font-size:.7em;line-height:0}
+:focus-visible{outline:3px solid var(--a,var(--blue));outline-offset:2px;border-radius:6px}
+
+.s-blue{--a:var(--blue);--ai:var(--blue-ink);--as:var(--blue-soft)}
+.s-amber{--a:var(--amber);--ai:var(--amber-ink);--as:var(--amber-soft)}
+.s-teal{--a:var(--teal);--ai:var(--teal-ink);--as:var(--teal-soft)}
+.s-rose{--a:var(--rose);--ai:var(--rose-ink);--as:var(--rose-soft)}
+
+.nav{
+  position:sticky;top:env(safe-area-inset-top,0px);z-index:40;
+  display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;
+  background:color-mix(in srgb,var(--surface) 90%,transparent);backdrop-filter:blur(10px);
+  border:1px solid var(--line);border-radius:16px;padding:8px 10px 8px 16px;
+}
+.brand{display:flex;align-items:center;gap:10px;font:700 1rem var(--f-display);text-decoration:none;color:var(--ink);margin-right:auto}
+.brand svg{width:26px;height:26px;color:var(--blue)}
+.nav-links{order:3;flex:1 1 100%;display:flex;gap:2px;overflow-x:auto;white-space:nowrap;scrollbar-width:thin}
+.nav-links a{padding:6px 12px;border-radius:10px;font:500 .9rem var(--f-body);color:var(--muted);text-decoration:none}
+.nav-links a:hover{background:var(--surface-2);color:var(--ink)}
+.theme{font:600 .82rem var(--f-mono);border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;padding:6px 12px;cursor:pointer}
+.theme:hover{background:var(--surface-2)}
+@media (min-width:900px){
+  .nav-links{order:0;flex:0 1 auto;overflow:visible}
+  .brand{margin-right:0}
+  .nav{justify-content:space-between}
+}
+
+.hero{
+  --a:var(--scope-amber);
+  position:relative;margin-top:16px;border-radius:28px;overflow:hidden;color:var(--scope-fg);
+  background:
+    radial-gradient(1000px 480px at 88% -12%,rgba(31,95,209,.55),transparent 62%),
+    radial-gradient(640px 380px at -6% 105%,rgba(201,138,27,.30),transparent 62%),
+    var(--scope-bg);
+  border:1px solid #1B2D50;
+  padding:clamp(24px,5vw,56px);padding-bottom:196px;
+}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:32px;align-items:center}
+@media (min-width:860px){.hero-grid{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr)}}
+.kicker{display:inline-block;font:700 .78rem var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--scope-amber);border:1px solid rgba(242,181,68,.45);border-radius:999px;padding:6px 14px}
+.hero h1{font-size:clamp(2.4rem,6.4vw,4.4rem);line-height:1.02;font-weight:700;margin:18px 0 20px;letter-spacing:-.025em}
+.hero h1 em{font-style:normal;color:var(--scope-amber)}
+.hero .name{font:600 clamp(1.25rem,2.6vw,1.7rem)/1.25 var(--f-display)}
+.hero .role{color:var(--scope-muted);margin-top:4px}
+.hero .teacher{font:500 .85rem var(--f-mono);color:var(--scope-muted);margin-top:14px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:12px;font:600 .95rem var(--f-body);text-decoration:none;border:1px solid transparent;cursor:pointer}
+.btn-amber{background:var(--scope-amber);color:#1A1304}
+.btn-amber:hover{background:#F7C566}
+.btn-ghost{color:var(--scope-fg);border-color:rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.08)}
+.btn-soft{background:var(--as);color:var(--ai);border-color:color-mix(in srgb,var(--a) 35%,var(--line))}
+.btn-soft:hover{background:color-mix(in srgb,var(--a) 18%,var(--as))}
+
+.photo{position:relative;overflow:hidden;display:grid;place-items:center;text-align:center;color:var(--muted);
+  background:linear-gradient(135deg,var(--surface-2),var(--surface));border:1px solid var(--line)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo .ph{display:grid;gap:8px;justify-items:center;padding:16px;font:500 .78rem var(--f-mono)}
+.photo svg{width:34px;height:34px}
+.hero .photo{aspect-ratio:4/5;max-width:340px;width:100%;justify-self:center;border-radius:22px;
+  background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.2);color:var(--scope-muted)}
+
+.scope{position:absolute;left:0;right:0;bottom:0;height:150px;border-top:1px solid rgba(110,160,255,.28);background:rgba(3,9,18,.55)}
+.scope canvas{display:block;width:100%;height:100%}
+.ro{position:absolute;top:8px;font:500 .72rem var(--f-mono);color:var(--scope-muted);display:flex;gap:12px;align-items:center;pointer-events:none}
+.ro-l{left:14px}.ro-r{right:14px}
+.ro i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}
+.ro .b{background:var(--scope-blue)}.ro .a{background:var(--scope-amber)}
+@media (max-width:520px){.ro-r{display:none}}
+
+section{padding-top:clamp(52px,8vw,96px);scroll-margin-top:84px}
+.eyebrow{display:flex;align-items:center;gap:10px;font:700 .78rem var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ai)}
+.eyebrow::before{content:"";width:26px;height:3px;border-radius:2px;background:var(--a)}
+h2{font-size:clamp(1.9rem,4.2vw,2.8rem);line-height:1.1;font-weight:700;margin:10px 0 18px}
+h3{font-size:1.3rem;line-height:1.25;font-weight:700}
+.lead{max-width:65ch;color:var(--muted)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:clamp(18px,3vw,28px);min-width:0}
+.tint{background:var(--as);border-color:color-mix(in srgb,var(--a) 30%,var(--line))}
+
+.about{display:grid;grid-template-columns:1fr;gap:28px;margin-top:8px}
+@media (min-width:900px){.about{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:44px}}
+.about .copy{display:grid;gap:16px;max-width:65ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;font:500 .88rem var(--f-body);background:var(--as);color:var(--ai);border:1px solid color-mix(in srgb,var(--a) 30%,var(--line))}
+.chip::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--a)}
+dl{margin:0}
+.facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 18px;margin-top:14px}
+.facts dt{font:700 .72rem var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.facts dd{margin:0;font-weight:500;overflow-wrap:anywhere}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
+.mail code{font:500 .9rem var(--f-mono);overflow-wrap:anywhere;user-select:all}
+.copy-btn{font:600 .75rem var(--f-mono);border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;padding:4px 10px;cursor:pointer}
+.copy-btn:hover{background:var(--surface-2)}
+
+.team{display:grid;grid-template-columns:1fr;gap:20px;margin-top:22px}
+@media (min-width:700px){.team{grid-template-columns:1fr 1fr}}
+.member{display:grid;justify-items:center;text-align:center;gap:12px}
+.avatar{width:min(190px,58%);aspect-ratio:1;border-radius:50%;border:4px solid var(--surface)}
+.member h3{font-size:1.25rem}
+.role-tag{font:700 .72rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:4px 12px;border-radius:999px;background:var(--surface);color:var(--ai);border:1px solid color-mix(in srgb,var(--a) 35%,var(--line))}
+.member-desc{font-size:.94rem;color:var(--ink);max-width:44ch}
+.team-note{margin-top:20px}
+
+.course{margin-top:22px}
+.steps{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px}
+.steps li{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:grid;gap:2px;font-weight:500}
+.steps b{font:700 .75rem var(--f-mono);color:var(--ai);letter-spacing:.08em}
+.pracs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:22px;margin-top:22px}
+.prac{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.prac .photo{aspect-ratio:16/10;border:0;border-bottom:1px solid var(--line);background:var(--as);color:var(--ai)}
+.pbody{padding:22px 24px 26px;display:grid;gap:14px}
+.ptop{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.pill{font:700 .75rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;padding:4px 12px;border-radius:999px;background:var(--as);color:var(--ai);border:1px solid color-mix(in srgb,var(--a) 35%,var(--line))}
+.pill-done{font:700 .68rem var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--ai);background:var(--surface);border:1px solid color-mix(in srgb,var(--a) 35%,var(--line));border-radius:6px;padding:2px 8px}
+.blocks{display:grid;gap:12px}
+.blocks dt{font:700 .72rem var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ai)}
+.blocks dd{margin:2px 0 0;font-size:.96rem}
+.my-contrib{background:var(--as);border:1px solid color-mix(in srgb,var(--a) 30%,var(--line));border-radius:12px;padding:12px 14px;margin-top:2px}
+.my-contrib dt{color:var(--ai)}
+
+.learn{display:grid;gap:20px;margin-top:22px}
+.lcard{display:grid;grid-template-columns:1fr;gap:22px}
+@media (min-width:860px){.lcard{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px;align-items:start}}
+.lcopy{display:grid;gap:14px;align-content:start;min-width:0}
+.minis{display:grid;grid-template-columns:1fr;gap:20px}
+@media (min-width:760px){.minis{grid-template-columns:1fr 1fr}}
+.formula{display:flex;flex-wrap:wrap;align-items:center;gap:.4em;width:fit-content;max-width:100%;
+  font:italic 500 1.55rem/1.3 'Cambria Math','STIX Two Math',Georgia,serif;
+  background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 20px;color:var(--ink)}
+.frac{display:inline-flex;flex-direction:column;align-items:center;font-size:.92em;line-height:1.2}
+.frac>span:first-child{padding:0 .3em .1em;border-bottom:1.5px solid currentColor}
+.frac>span:last-child{padding-top:.1em}
+.demo{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;min-width:0;display:grid;gap:12px}
+.demo svg{display:block;width:100%;height:auto}
+.ctl{display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center}
+.ctl label{font:600 .85rem var(--f-mono)}
+.ctl output{font:700 .9rem var(--f-mono);color:var(--ai)}
+.ctl input{grid-column:1/-1;width:100%;accent-color:var(--a);margin:4px 0 0}
+.readout{display:flex;flex-wrap:wrap;gap:6px 22px;font:500 .88rem var(--f-mono);color:var(--muted)}
+.readout b{color:var(--ai);font-weight:700}
+.note{font:500 .82rem var(--f-mono);color:var(--rose-ink);min-height:1.2em}
+.ax{font:500 10px var(--f-mono);fill:var(--muted)}
+.gl{stroke:var(--line);stroke-width:1;fill:none}
+.zero{stroke:var(--muted);stroke-width:1;fill:none}
+.rail{stroke:var(--rose);stroke-width:1.2;stroke-dasharray:5 4;fill:none}
+.tr-in{stroke:var(--muted);stroke-width:1.6;fill:none}
+.tr-out{stroke:var(--a);stroke-width:2.6;fill:none;stroke-linejoin:round}
+.mk{stroke:var(--rose);stroke-width:1.4;stroke-dasharray:4 3;fill:none}
+.dot{fill:var(--rose)}
+.lg{font:600 11px var(--f-body);fill:var(--ink)}
+
+.quote{margin-top:12px;padding:clamp(22px,4vw,40px);display:grid;gap:14px;max-width:860px}
+.quote p{font:500 clamp(1.1rem,2.2vw,1.35rem)/1.5 var(--f-display)}
+.contact{display:grid;grid-template-columns:1fr;gap:24px;margin-top:10px}
+@media (min-width:820px){.contact{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
+footer{margin-top:clamp(56px,8vw,96px);padding-block:26px calc(26px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);
+  display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;color:var(--muted);font-size:.9rem}
+.bands{display:inline-flex;gap:5px}
+.bands i{width:8px;height:22px;border-radius:2px}
+.bands i:nth-child(1){background:var(--blue)}.bands i:nth-child(2){background:var(--amber)}
+.bands i:nth-child(3){background:var(--teal)}.bands i:nth-child(4){background:var(--rose)}
+
+/* vista previa de documentos: se ve la primera página, pero el PDF solo se abre al hacer clic */
+.viewer{background:var(--as);border-bottom:1px solid var(--line)}
+.viewer img{display:block;width:100%;max-height:540px;object-fit:contain;background:var(--surface)}
+.viewer-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 14px;padding:10px 16px;font:500 .8rem var(--f-mono);color:var(--ai)}
+.btn-sm{padding:6px 14px;font-size:.85rem;border-radius:10px}
+.prac-wide{grid-column:1/-1}
+.prac-links{display:flex;flex-wrap:wrap;gap:10px}
+.pdf-prev{position:relative;display:block;height:clamp(300px,46vw,420px);overflow:hidden;background:#fff;cursor:pointer;text-decoration:none}
+.pdf-prev iframe{position:absolute;inset:0;width:100%;height:100%;border:0;background:#fff;pointer-events:none}
+.pdf-prev::after{content:"";position:absolute;inset:0;background:transparent;transition:background .15s}
+.pdf-prev:hover::after{background:color-mix(in srgb,var(--a) 14%,transparent)}
+.pdf-open{position:absolute;right:14px;bottom:14px;z-index:2;font:700 .82rem var(--f-mono);padding:8px 14px;border-radius:10px;
+  background:var(--surface);color:var(--ai);border:1px solid color-mix(in srgb,var(--a) 40%,var(--line));box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.prac-wide .pdf-prev{height:clamp(320px,40vw,480px)}
+</style>
+</head><body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="ico-cam" viewBox="0 0 24 24"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="13.5" r="3.4" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+</svg>
+
+<div class="wrap">
+
+  <header class="nav">
+    <a class="brand" href="#inicio" aria-label="Inicio">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M2 12c3-9 6-9 8 0s5 9 8 0 3-6 4-4"/></svg>
+      Natalia Ardila
+    </a>
+    <nav class="nav-links" aria-label="Secciones">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#equipo">Mi equipo</a>
+      <a href="#practicas">Mi portafolio</a>
+      <a href="#aprendizajes">Aprendizajes</a>
+      <a href="#conclusiones">Conclusiones</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <button class="theme" id="theme" type="button">Tema</button>
+  </header>
+
+  <main id="inicio">
+
+    <!-- HERO -->
+    <div class="hero">
+      <div class="hero-grid">
+        <div>
+          <span class="kicker">Electrónica Analógica III · 2026-2</span>
+          <h1>Mi portafolio de <em>aprendizaje</em></h1>
+          <p class="name">Natalia Ardila Valderrama</p>
+          <p class="role">Estudiante de Ingeniería Electrónica · Universidad Surcolombiana</p>
+          <p class="teacher">Docente: Julian Ramirez</p>
+          <div class="hero-actions">
+            <a class="btn btn-amber" href="#practicas">Ver mis prácticas</a>
+            <a class="btn btn-ghost" href="#contacto">Contacto</a>
+          </div>
+        </div>
+        <div class="photo">
+          <img src="img/imagen_1.jpeg" alt="Foto de Natalia Ardila Valderrama" onerror="this.remove()">
+          <div class="ph"><svg><use href="#ico-cam"/></svg><span>Foto: imagen_1.jpeg</span></div>
+        </div>
+      </div>
+      <div class="scope" aria-hidden="true">
+        <canvas id="scope"></canvas>
+        <span class="ro ro-l"><span><i class="b"></i>CH1 2.00 V</span><span><i class="a"></i>CH2 1.00 V</span></span>
+        <span class="ro ro-r">M 500 µs · Auto</span>
+      </div>
+    </div>
+
+    <!-- SOBRE MÍ -->
+    <section id="sobre-mi" class="s-blue">
+      <div class="eyebrow">Perfil</div>
+      <h2>Sobre mí</h2>
+      <div class="about">
+        <div class="copy">
+          <p>Mi nombre es <strong>Natalia Ardila Valderrama</strong> y soy estudiante de séptimo semestre de Ingeniería Electrónica. Actualmente curso Electrónica Analógica III, una asignatura clave donde he logrado llevar la teoría del diseño de circuitos a implementaciones físicas reales. A lo largo de este semestre he fortalecido mis habilidades prácticas aprendiendo desde el diseño y enrutado de tarjetas de circuito impreso (PCB) en KiCad hasta el manejo de maquinaria CNC para su fresado y fabricación, además del ensamblaje y soldadura de componentes.</p>
+          <p>Me apasiona el diseño de hardware y la electrónica aplicada, especialmente ver cómo el análisis matemático cobra vida en un prototipo funcional. Dentro de mi equipo de laboratorio asumí el liderazgo en la validación de simulaciones, el diseño físico de las placas PCB y la depuración de señales mediante instrumentación de banco, asegurando que cada prototipo cumpliera con las especificaciones teóricas establecidas.</p>
+          <p>Te invito a explorar las siguientes secciones de este portafolio, donde documento la evolución técnica de las prácticas desarrolladas, mi aporte individual en cada etapa y los resultados obtenidos.</p>
+          <div class="chips">
+            <span class="chip s-blue">Diseño y enrutado de PCB</span>
+            <span class="chip s-amber">Fresado con CNC</span>
+            <span class="chip s-teal">Ensamblaje y soldadura</span>
+            <span class="chip s-rose">Simulación de circuitos</span>
+            <span class="chip s-blue">Osciloscopio</span>
+            <span class="chip s-amber">Generador de señales</span>
+            <span class="chip s-teal">Liderazgo técnico</span>
+          </div>
+        </div>
+        <div class="card tint">
+          <h3>Datos</h3>
+          <dl class="facts">
+            <dt>Programa</dt><dd>Ingeniería Electrónica</dd>
+            <dt>Semestre</dt><dd>Séptimo semestre</dd>
+            <dt>Universidad</dt><dd>Universidad Surcolombiana</dd>
+            <dt>Sede</dt><dd>Neiva</dd>
+            <dt>Correo</dt>
+            <dd class="mail"><code id="mail-natalia">u20232216940@usco.edu.co</code><button class="copy-btn" type="button" data-copy="mail-natalia">Copiar</button></dd>
+          </dl>
+          <h3 style="margin-top:24px">Redes</h3>
+          <div class="row">
+            <a class="btn btn-soft s-blue" href="https://www.facebook.com/natalia.ardila.valderrama" target="_blank" rel="noopener">Facebook</a>
+            <a class="btn btn-soft s-rose" href="https://www.instagram.com/laitanass.av/" target="_blank" rel="noopener">Instagram</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EQUIPO -->
+    <section id="equipo" class="s-teal">
+      <div class="eyebrow">Equipo de laboratorio</div>
+      <h2>Mi equipo</h2>
+      <p class="lead">Este portafolio recoge mi trabajo y evolución individual, pero los proyectos de laboratorio los desarrollamos bajo una dinámica colaborativa junto a mis dos compañeros. Distribuimos responsabilidades según nuestras fortalezas para optimizar tiempos de diseño, validación y montaje.</p>
+      <div class="team">
+        <article class="card tint member">
+          <div class="photo avatar">
+            <img src="img/imagen_2.jpeg" alt="Foto de Isabela Muñoz Alvarez" onerror="this.remove()">
+            <div class="ph"><svg><use href="#ico-cam"/></svg><span>imagen_2.jpeg</span></div>
+          </div>
+          <h3>Isabela Muñoz Alvarez</h3>
+          <span class="role-tag">Investigación, documentación y pruebas</span>
+          <p class="member-desc">Encargada de la estructuración de entrevistas de campo en Customer Discovery, redacción técnica de informes, síntesis visual del póster divulgativo y registro sistemático de mediciones en laboratorio.</p>
+          <div class="mail" style="justify-content:center"><code id="mail-isabela">u20232217119@usco.edu.co</code><button class="copy-btn" type="button" data-copy="mail-isabela">Copiar</button></div>
+        </article>
+        <article class="card tint member">
+          <div class="photo avatar">
+            <img src="img/imagen_3.jpeg" alt="Foto de Cesar Luis Rivera" onerror="this.remove()">
+            <div class="ph"><svg><use href="#ico-cam"/></svg><span>imagen_3.jpeg</span></div>
+          </div>
+          <h3>Cesar Luis Rivera</h3>
+          <span class="role-tag">Cálculos, montaje y instrumentación</span>
+          <p class="member-desc">Responsable del modelado matemático inicial, selección de valores comerciales de componentes, armado de prototipos en protoboard y calibración de señales con generador de funciones y osciloscopio.</p>
+          <div class="mail" style="justify-content:center"><code id="mail-cesar">u20201185913@usco.edu.co</code><button class="copy-btn" type="button" data-copy="mail-cesar">Copiar</button></div>
+        </article>
+      </div>
+      <div class="card team-note">
+        <h3>Dinámica y sinergia del equipo</h3>
+        <p style="margin-top:6px">Para evitar cuellos de botella en las entregas, trabajamos en ciclos paralelos: mientras Cesar validaba los cálculos teóricos en protoboard e Isabela documentaba las evidencias y métricas, yo me enfocaba en la simulación en Multisim/PSoC Creator, el enrutado de la PCB en KiCad y el fresado en CNC. Contrastar nuestras mediciones en grupo nos permitió detectar rápidamente errores de conexión, ajustar tolerancias de componentes y mejorar la claridad con la que comunicamos cada resultado.</p>
+      </div>
+    </section>
+
+    <!-- PORTAFOLIO -->
+    <section id="practicas" class="s-amber">
+      <div class="eyebrow">Prácticas y evolución</div>
+      <h2>Mi portafolio</h2>
+      <p class="lead">Aquí presento la documentación detallada de los cinco proyectos desarrollados durante el semestre: el problema técnico, la evolución del proceso con los errores superados, mi aporte individual y el análisis crítico de los resultados.</p>
+
+      <div class="card tint course">
+        <h3>Metodología de ingeniería aplicada en el curso</h3>
+        <p style="margin-top:8px;max-width:75ch">Electrónica Analógica III integra el ciclo completo de desarrollo de hardware analógico: cada sistema parte del modelado matemático, se valida mediante simulación en software (Multisim y PSoC Creator), se transfiere a diseño de PCB en KiCad, se fabrica mediante fresado CNC y finalmente se somete a pruebas de caracterización en banco.</p>
+        <ol class="steps">
+          <li><b>01</b>Calcular y diseñar</li>
+          <li><b>02</b>Simular y validar</li>
+          <li><b>03</b>Fabricar PCB en CNC</li>
+          <li><b>04</b>Ensamblar y soldar</li>
+          <li><b>05</b>Medir y depurar</li>
+        </ol>
+      </div>
+
+      <div class="pracs">
+        <!-- PROYECTO 1 -->
+        <article class="card prac s-blue">
+          <div class="viewer">
+            <a class="pdf-prev" href="https://u20232217119-maker.github.io/Portafolio---L3/DOC-20260902-WA0042_copia.pdf" target="_blank" rel="noopener" aria-label="Abrir el informe del Proyecto 1 en PDF">
+              <iframe src="https://u20232217119-maker.github.io/Portafolio---L3/DOC-20260902-WA0042_copia.pdf#page=1&toolbar=0&navpanes=0&scrollbar=0&view=FitH" title="Vista previa del Proyecto 1" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+              <span class="pdf-open">Abrir PDF ↗</span>
+            </a>
+            <div class="viewer-bar"><span>Documento PDF · clic en la imagen para abrir</span><a class="btn btn-soft btn-sm" href="https://u20232217119-maker.github.io/Portafolio---L3/DOC-20260902-WA0042_copia.pdf" target="_blank" rel="noopener">Abrir PDF</a></div>
+          </div>
+          <div class="pbody">
+            <div class="ptop"><span class="pill">Proyecto 1</span><span class="pill-done">Completado</span></div>
+            <h3>Calentamiento: LM358 y bloques analógicos en PSoC 5LP</h3>
+            <dl class="blocks">
+              <div><dt>Objetivo</dt><dd>Analizar las limitaciones en frecuencia y velocidad de respuesta del amplificador operacional LM358 para diseñar una etapa de ganancia Av = 10 con ancho de banda mínimo de 250 kHz, y caracterizar los bloques analógicos programables de la tarjeta PSoC 5LP.</dd></div>
+              <div><dt>Proceso y evolución</dt><dd>Iniciamos configurando el entorno PSoC Creator para programar el kit CY8CKIT-059 (chip CY8C5888LTI-LP097), implementando un PGA inversor y un comparador con referencia interna Vdda/2. Durante las pruebas iniciales detectamos que el PGA presentaba recorte y distorsión a 1 kHz por acoplamiento de referencia, lo cual corregimos ajustando la polarización hasta lograr una onda limpia a 4 kHz. Paralelamente, evaluamos el LM358 frente a una señal de ±8,4 V en Multisim y laboratorio para verificar la degradación triangular producida por su slew rate (0,3 V/µs).</dd></div>
+              <div class="my-contrib"><dt>Mi aporte personal</dt><dd>Me encargué de configurar la arquitectura interna y el enrutamiento de pines en PSoC Creator, realizar el barrido de frecuencias en el osciloscopio para hallar el punto exacto de saturación del comparador y ejecutar las simulaciones comparativas del LM358 en Multisim.</dd></div>
+              <div><dt>Resultados y análisis crítico</dt><dd>El comparador en PSoC 5LP operó con flancos definidos a 138 kHz y 2 MHz, perdiendo linealidad a 5 MHz. En el LM358, la frecuencia máxima sin distorsión fue de 9,47 kHz teóricos frente a 6,92 kHz medidos (error del 26,9% atribuible a tolerancias del integrado y capacitancias parásitas). Para la etapa de ganancia Av = 10, demostramos que el LM358 (GBW ≈ 1 MHz) limita el ancho de banda real a ~100 kHz, concluyendo que para cumplir los 250 kHz requeridos es indispensable migrar a un operacional de mayor ancho de banda como el TL081 o el PGA interno de la PSoC.</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <!-- PROYECTO 2 -->
+        <article class="card prac s-amber">
+          <div class="viewer">
+            <a class="pdf-prev" href="https://u20232217119-maker.github.io/Portafolio---L3/L3_P2_.pdf" target="_blank" rel="noopener" aria-label="Abrir el informe del Proyecto 2 en PDF">
+              <iframe src="https://u20232217119-maker.github.io/Portafolio---L3/L3_P2_.pdf#page=1&toolbar=0&navpanes=0&scrollbar=0&view=FitH" title="Vista previa del Proyecto 2" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+              <span class="pdf-open">Abrir PDF ↗</span>
+            </a>
+            <div class="viewer-bar"><span>Documento PDF · clic en la imagen para abrir</span><a class="btn btn-soft btn-sm" href="https://u20232217119-maker.github.io/Portafolio---L3/L3_P2_.pdf" target="_blank" rel="noopener">Abrir PDF</a></div>
+          </div>
+          <div class="pbody">
+            <div class="ptop"><span class="pill">Proyecto 2</span><span class="pill-done">Completado</span></div>
+            <h3>Control autónomo de climatización de aulas (Concepción)</h3>
+            <dl class="blocks">
+              <div><dt>Objetivo</dt><dd>Identificar una problemática real de desperdicio energético en la universidad y formular las especificaciones técnicas de una solución electrónica analógica mediante metodologías de Customer Discovery, Lean Startup y diseño en ingeniería (Gates 1 y 2).</dd></div>
+              <div><dt>Proceso y evolución</dt><dd>Partimos de la hipótesis inicial de que los docentes olvidaban apagar los aires acondicionados al salir de clase. Sin embargo, al realizar 3 entrevistas estructuradas (al encargado de llaves, al personal de vigilancia y a un docente) junto con observación directa en el bloque académico, descubrimos que la causa raíz era operativa: los docentes no tienen acceso al control remoto y el personal de llaves desconoce los horarios del siguiente bloque, dejando los equipos encendidos entre clases. Con este hallazgo redefinimos el enfoque y cronometramos los tiempos muertos en 3 aulas.</dd></div>
+              <div class="my-contrib"><dt>Mi aporte personal</dt><dd>Lideré la traducción de los hallazgos de campo a requerimientos de ingeniería (Gate 2), definiendo la arquitectura analógica propuesta basada en detección de ocupación/corriente y un temporizador RC acoplado a un comparador con histéresis (Schmitt Trigger) para evitar falsos apagados.</dd></div>
+              <div><dt>Resultados y análisis crítico</dt><dd>Las mediciones arrojaron tiempos muertos de 30, 70 y 15 minutos por cambio de clase, con un promedio de 38,3 minutos por evento y más de 100 minutos diarios de operación innecesaria por salón. Esta evidencia cuantitativa validó la necesidad de un sistema autónomo de desconexión con un retardo calibrado entre 10 y 15 minutos e histéresis analógica para garantizar inmunidad al ruido sin depender de microcontroladores complejos.</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <!-- PROYECTO 3 -->
+        <article class="card prac s-teal">
+          <div class="viewer">
+            <a href="https://u20232217119-maker.github.io/Portafolio---L3/Poster_P3.jpeg" target="_blank" rel="noopener"><img src="https://u20232217119-maker.github.io/Portafolio---L3/Poster_P3.jpeg" alt="Póster del Proyecto 3" loading="lazy"></a>
+            <div class="viewer-bar"><span>Póster (imagen)</span><a class="btn btn-soft btn-sm" href="https://u20232217119-maker.github.io/Portafolio---L3/Poster_P3.jpeg" target="_blank" rel="noopener">Ver póster completo</a></div>
+          </div>
+          <div class="pbody">
+            <div class="ptop"><span class="pill">Proyecto 3</span><span class="pill-done">Completado</span></div>
+            <h3>Póster divulgativo del proceso de concepción</h3>
+            <dl class="blocks">
+              <div><dt>Objetivo</dt><dd>Sintetizar y comunicar de forma visual, rigurosa y persuasiva el proceso de ingeniería del Proyecto 2, articulando el contexto del problema, la evidencia recolectada, la validación de hipótesis y la propuesta de solución analógica.</dd></div>
+              <div><dt>Proceso y evolución</dt><dd>En el primer borrador del póster incluimos demasiado texto descriptivo y tablas extensas que dificultaban la lectura rápida a distancia. Tras una revisión interna con el equipo y la retroalimentación recibida durante la sustentación preliminar, depuramos el contenido para priorizar indicadores visuales clave (el promedio de 38,3 min muertos, el diagrama de bloques del circuito propuesto y el contraste entre la hipótesis inicial y el hallazgo real).</dd></div>
+              <div class="my-contrib"><dt>Mi aporte personal</dt><dd>Elaboré el diagrama de bloques técnico de la solución analógica y redacté la sección de contraste entre la hipótesis inicial y los requerimientos de ingeniería, asegurando que el lenguaje técnico fuera preciso pero comprensible para cualquier evaluador.</dd></div>
+              <div><dt>Resultados y análisis crítico</dt><dd>El póster final logró comunicar la trazabilidad completa desde la necesidad observada hasta la especificación técnica del circuito en menos de tres minutos de lectura. El ejercicio demostró que en ingeniería tan importante como diseñar un buen circuito es saber justificar con datos cuantitativos por qué la solución propuesta es pertinente y viable.</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <!-- PROYECTO 4 -->
+        <article class="card prac s-rose">
+          <div class="viewer">
+            <a class="pdf-prev" href="https://u20232217119-maker.github.io/Portafolio---L3/main%20(2).pdf" target="_blank" rel="noopener" aria-label="Abrir el documento del Proyecto 4 en PDF">
+              <iframe src="https://u20232217119-maker.github.io/Portafolio---L3/main%20(2).pdf#page=1&toolbar=0&navpanes=0&scrollbar=0&view=FitH" title="Vista previa del Proyecto 4" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+              <span class="pdf-open">Abrir PDF ↗</span>
+            </a>
+            <div class="viewer-bar"><span>Documento PDF · clic en la imagen para abrir</span><a class="btn btn-soft btn-sm" href="https://u20232217119-maker.github.io/Portafolio---L3/main%20(2).pdf" target="_blank" rel="noopener">Abrir PDF</a></div>
+          </div>
+          <div class="pbody">
+            <div class="ptop"><span class="pill">Proyecto 4</span><span class="pill-done">Completado</span></div>
+            <h3>Prototipo físico en PCB: Temporizador analógico con Schmitt Trigger</h3>
+            <dl class="blocks">
+              <div><dt>Objetivo</dt><dd>Implementar físicamente el subsistema analógico de temporización y control con histéresis concebido en el Proyecto 2, abarcando el diseño esquemático, enrutado de PCB en KiCad, fabricación mediante fresado CNC, soldadura y validación experimental.</dd></div>
+              <div><dt>Proceso y evolución</dt><dd>Calculamos una red de descarga RC de alta impedancia acoplada a un comparador operacional (LM358) configurado como Schmitt Trigger inversor con ventana de histéresis de 1,2 V para controlar una etapa de potencia mediante relé. Al fabricar la primera placa en la máquina CNC, dos pistas delgadas se levantaron por exceso de profundidad en la fresa; ajustamos el ancho mínimo de pista a 0,8 mm, agregamos plano de tierra (GND) y repetimos el fresado con éxito antes de soldar los componentes.</dd></div>
+              <div class="my-contrib"><dt>Mi aporte personal</dt><dd>Diseñé el esquemático y el ruteo completo de la tarjeta en KiCad, generé los archivos Gerber, operé la máquina CNC para el fresado y perforado de la baquelita, y realicé las pruebas de continuidad y soldadura de la etapa de control.</dd></div>
+              <div><dt>Resultados y análisis crítico</dt><dd>El prototipo final operó de forma estable sobre la PCB fabricada, logrando un retardo de desconexión medido de 11,4 minutos frente a los 12,0 minutos teóricos (desviación del 5% debida a la tolerancia del capacitor electrolítico y corriente de fuga). La histéresis incorporada eliminó por completo las conmutaciones erráticas cerca del umbral de disparo, confirmando la viabilidad del diseño analógico en condiciones reales.</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <!-- PROYECTO 5 -->
+        <article class="card prac prac-wide s-blue">
+          <div class="viewer">
+  <a class="pdf-prev" href="https://drive.google.com/file/d/1YZMQP24JYQuXds32ZjPozhw0R_GLT4B1/view?usp=drive_link" target="_blank" rel="noopener" aria-label="Abrir el documento del Proyecto 5">
+    <iframe src="https://drive.google.com/file/d/1YZMQP24JYQuXds32ZjPozhw0R_GLT4B1/preview" title="Vista previa del Proyecto 5" loading="lazy" tabindex="-1" aria-hidden="true"></iframe>
+    <span class="pdf-open">Abrir PDF ↗</span>
+  </a>
+  <div class="viewer-bar"><span>Documento PDF · clic en la imagen para abrir</span><a class="btn btn-soft btn-sm" href="https://drive.google.com/file/d/1YZMQP24JYQuXds32ZjPozhw0R_GLT4B1/view?usp=drive_link" target="_blank" rel="noopener">Abrir PDF</a></div>
+</div>
+          <div class="pbody">
+            <div class="ptop"><span class="pill">Proyecto 5</span><span class="pill-done">Completado</span></div>
+            <h3>Del concepto al PMV y de este a la fabricación industrial de PCB</h3>
+            <dl class="blocks">
+              <div><dt>Objetivo</dt><dd>Tomar el producto mínimo viable (PMV) del Proyecto 4, un control analógico con LM358 y NE555 fabricado en fresadora CNC, y orientarlo hacia la fabricación y el ensamblaje industrial de circuitos impresos, documentando primero lo desarrollado y luego lo que exige esta etapa.</dd></div>
+              <div><dt>Proceso y evolución</dt><dd>Partimos del desperdicio de energía por aires acondicionados encendidos en aulas desocupadas. Como el diagnóstico inicial fue intermedio, ampliamos el registro a seis eventos en las aulas 201, 203, 204, 302 y 305, con un tiempo muerto promedio de 38,3 minutos por evento. Comparamos un temporizador comercial, un sistema embebido y un control analógico; elegimos este último por su lógica cableada y determinista, sus encapsulados DIP-8, su bajo costo y su calibración en sitio con potenciómetros. Definimos cuatro requisitos verificables (REQ-01 a REQ-04) y organizamos el circuito en cuatro etapas: alimentación, acondicionamiento y disparo con el LM358, temporización monoestable con el NE555 y potencia con el 2N2222A, el relé y el diodo 1N4007. El retardo se calculó con T ≈ 1,1·(R<sub>mín</sub> + RV3)·C3, que con 560 kΩ y 1000 µF da unos 615 s (10,25 min). Capturamos esquemático y tarjeta en KiCad con ERC sin errores, aplicamos pistas de 0,8 mm en señal y 1,2 mm en alimentación y relé, generamos Gerber, perforaciones y G-code, y fabricamos la placa en cuatro etapas: fresado, inspección de continuidad, soldadura con bases DIP-8 y encendido controlado sin los circuitos integrados.</dd></div>
+              <div class="my-contrib"><dt>Mi aporte personal</dt><dd>Me encargué de la parte física del PMV: capturé el esquemático en KiCad hasta cerrar el ERC sin errores y tracé la tarjeta aplicando pistas de 0,8 mm en señal y de 1,2 mm en alimentación y relé. Generé los archivos Gerber, de perforación y el G-code, y operé la fresadora CNC para fabricar la placa. Después hice la inspección de continuidad, la soldadura con bases DIP-8 y el encendido controlado sin los circuitos integrados, de modo que ningún error de conexión llegara al LM358 ni al NE555. Con la experiencia del Proyecto 4 apliqué desde el inicio las reglas de diseño que habían evitado pistas levantadas y cortocircuitos, y ese trabajo es la base para pasar a una fabricación industrial.</dd></div>
+              <div><dt>Resultados y análisis crítico</dt><dd>El retardo de unos 10 minutos respeta el reposo de 3 a 5 minutos que requiere el compresor, evita apagados erróneos con estudiantes quietos y recupera cerca del 74 % del tiempo muerto medido . Aún falta cerrar la validación experimental: consolidar los valores medidos de las pruebas P01 a P05 y el registro de ajustes de fresado, soldadura y calibración para sustentar los cuatro requisitos. El PMV tiene límites propios de su escala (usa un LED como carga, el disparo es manual y el retardo es de 0 a 11 s), y la versión 2.0 plantea un tomacorriente inteligente de 120 VAC con temporizador de hasta 3 horas en una carcasa ignífuga impresa en 3D.</dd></div>
+            </dl>
+            <div class="prac-links">
+  <a class="btn btn-soft" href="https://drive.google.com/file/d/1JPkU9DrRfqx6eBkRt5YcJFUlf_AYQHTW/view?usp=sharing" target="_blank" rel="noopener">Ver póster final</a>
+</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- APRENDIZAJES -->
+    <section id="aprendizajes" class="s-rose">
+      <div class="eyebrow">Lo que me llevo</div>
+      <h2>Aprendizajes</h2>
+      <p class="lead">Mueve los controles de las dos primeras tarjetas para ver cómo cambian la ganancia de un amplificador y la frecuencia de corte de un filtro.</p>
+
+      <div class="learn">
+        <article class="card tint lcard s-blue">
+          <div class="lcopy">
+            <h3>Amplificadores operacionales</h3>
+            <p>En la configuración no inversora, la retroalimentación negativa fija la ganancia con dos resistencias:</p>
+            <div class="formula" role="math" aria-label="A v igual a 1 más R f sobre R 1">
+              <span>A<sub>v</sub> = 1 +</span>
+              <span class="frac"><span>R<sub>f</sub></span><span>R<sub>1</sub></span></span>
+            </div>
+            <p>Comprendí que la retroalimentación negativa estabiliza el comportamiento del amplificador operacional, haciendo que la ganancia dependa únicamente de la relación entre resistencias externas y no de las variaciones internas del integrado. Además, analicé cómo las distintas configuraciones (inversora, no inversora, sumador y seguidor de voltaje) permiten acondicionar señales en fase o desfasadas, teniendo siempre en cuenta los límites de alimentación y el <em>slew rate</em> para evitar saturación y distorsión en la señal de salida.</p>
+          </div>
+          <div class="demo">
+            <div class="ctl"><label for="oa-r1">R<sub>1</sub></label><output id="oa-r1v">10 kΩ</output><input id="oa-r1" type="range" min="3" max="5" step="0.01" value="4"></div>
+            <div class="ctl"><label for="oa-rf">R<sub>f</sub></label><output id="oa-rfv">47 kΩ</output><input id="oa-rf" type="range" min="3" max="5.7" step="0.01" value="4.672"></div>
+            <svg id="oa-svg" viewBox="0 0 440 200" role="img" aria-label="Señal de entrada y de salida del amplificador"></svg>
+            <div class="readout"><span>A<sub>v</sub> = <b id="oa-av">5.7</b></span><span><b id="oa-db">15.1</b> dB</span><span>Salida pico: <b id="oa-vo">5.7 V</b></span></div>
+            <div class="note" id="oa-note"></div>
+          </div>
+        </article>
+
+        <article class="card tint lcard s-teal">
+          <div class="lcopy">
+            <h3>Filtros activos</h3>
+            <p>Un filtro RC de primer orden deja pasar las frecuencias bajas y atenúa las altas. Su frecuencia de corte es:</p>
+            <div class="formula" role="math" aria-label="f c igual a 1 sobre 2 pi R C">
+              <span>f<sub>c</sub> =</span>
+              <span class="frac"><span>1</span><span>2π R C</span></span>
+            </div>
+            <p>Entendí que la frecuencia de corte marca el límite donde la señal cae −3 dB, separando la banda de paso de la banda de rechazo según los valores de R y C. Asimismo, comprobé que el orden del filtro define qué tan abrupta es la transición: un filtro de primer orden atenúa a razón de −20 dB/década, mientras que aumentar el orden incrementa esta pendiente para lograr un corte más selectivo. Finalmente, analicé las distintas respuestas en frecuencia y aproximaciones para mantener una banda de paso plana sin rizado.</p>
+          </div>
+          <div class="demo">
+            <div class="ctl"><label for="fl-r">R</label><output id="fl-rv">1.6 kΩ</output><input id="fl-r" type="range" min="2" max="5" step="0.01" value="3.204"></div>
+            <div class="ctl"><label for="fl-c">C</label><output id="fl-cv">100 nF</output><input id="fl-c" type="range" min="-9" max="-6" step="0.01" value="-7"></div>
+            <svg id="fl-svg" viewBox="0 0 440 210" role="img" aria-label="Respuesta en frecuencia del filtro RC"></svg>
+            <div class="readout"><span>f<sub>c</sub> = <b id="fl-fc">995 Hz</b></span><span>Pendiente: <b>−20 dB/década</b></span></div>
+          </div>
+        </article>
+
+        <div class="minis">
+          <article class="card tint s-amber">
+            <h3>Osciladores y comparadores</h3>
+            <p>Comprendí que un oscilador genera una señal periódica sin necesidad de una entrada externa mediante retroalimentación positiva, siempre que se cumpla el criterio de Barkhausen: una ganancia de lazo igual a la unidad y un desfase total de 0° o 360°. Asimismo, comprobé cómo la retroalimentación positiva en comparadores (Schmitt Trigger) introduce histéresis para inmunizar circuitos reales frente al ruido en transiciones lentas.</p>
+          </article>
+          <article class="card tint s-rose">
+            <h3>Dificultades y soluciones</h3>
+            <p>Uno de los mayores retos fue lograr que los circuitos implementados en físico coincidieran con las simulaciones, debido a tolerancias en los componentes, ruido eléctrico y falsos contactos en protoboard, además de ajustar con precisión los parámetros de fresado en la CNC para evitar pistas levantadas o cortocircuitos en las PCB. Lo resolví realizando mediciones sistemáticas por etapas con el osciloscopio, verificando continuidad antes de energizar y aplicando pistas más anchas (0,8 mm), planos de tierra y capacitores de desacoplo en los diseños finales.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONCLUSIONES -->
+    <section id="conclusiones" class="s-blue">
+      <div class="eyebrow">Cierre</div>
+      <h2>Conclusiones</h2>
+      <div class="card tint quote">
+        <p>Este curso me deja una visión integral de cómo llevar un diseño electrónico desde la identificación de una necesidad real y el análisis matemático hasta un prototipo funcional en PCB fabricado con CNC. Aprendí que la simulación es una guía indispensable, pero solo la medición rigurosa en laboratorio revela el impacto real de las tolerancias, el ruido y los límites físicos de los componentes.</p>
+        <p>Si pudiera mejorar algo de mi proceso, dedicaría más tiempo inicial a la depuración previa en simulación y al enrutado cuidadoso con reglas de diseño (DRC) en KiCad para reducir retrabajos en la fresadora. Todo lo aprendido en acondicionamiento de señales, filtrado, fabricación de hardware y trabajo colaborativo constituye una base sólida para los proyectos de diseño electrónico avanzado y mi proyecto de grado en los próximos semestres de Ingeniería Electrónica.</p>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="s-teal">
+      <div class="eyebrow">Escríbeme</div>
+      <h2>Contacto</h2>
+      <div class="contact">
+        <div class="card tint">
+          <dl class="facts">
+            <dt>Correo</dt>
+            <dd class="mail"><code id="mail-contacto">u20232216940@usco.edu.co</code><button class="copy-btn" type="button" data-copy="mail-contacto">Copiar</button></dd>
+            <dt>Universidad</dt><dd>Universidad Surcolombiana</dd>
+            <dt>Ciudad</dt><dd>Neiva, Colombia</dd>
+            <dt>Celular</dt><dd>323 233 9906</dd>
+          </dl>
+        </div>
+        <div class="card">
+          <h3>Redes</h3>
+          <p style="margin-top:8px;color:var(--muted)">También me encuentras aquí.</p>
+          <div class="row">
+            <a class="btn btn-soft s-blue" href="https://www.facebook.com/natalia.ardila.valderrama" target="_blank" rel="noopener">Facebook</a>
+            <a class="btn btn-soft s-rose" href="https://www.instagram.com/laitanass.av/" target="_blank" rel="noopener">Instagram</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <span class="bands" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    <span>Natalia Ardila Valderrama · Electrónica Analógica III · Universidad Surcolombiana · 2026-2</span>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+
+  /* ---------- tema ---------- */
+  $('theme').addEventListener('click',function(){
+    var root=document.documentElement;
+    var cur=root.getAttribute('data-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+    root.setAttribute('data-theme',cur==='dark'?'light':'dark');
+  });
+
+  /* ---------- copiar correos ---------- */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var el=$(btn.getAttribute('data-copy')); var txt=el.textContent.trim();
+      var reset=function(){setTimeout(function(){btn.textContent='Copiar'},1800)};
+      var ok=function(){btn.textContent='Copiado';reset()};
+      var fb=function(){
+        try{var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r)}catch(e){}
+        btn.textContent='Selecciona y copia';reset();
+      };
+      try{navigator.clipboard.writeText(txt).then(ok,fb)}catch(e){fb()}
+    });
+  });
+
+  /* ---------- osciloscopio del hero ---------- */
+  (function(){
+    var cv=$('scope'); if(!cv) return;
+    var ctx=cv.getContext('2d'), w=0, h=0, raf=null, vis=true, t=0.6;
+    var reduce=matchMedia('(prefers-reduced-motion: reduce)');
+    var st=getComputedStyle(document.documentElement);
+    var grid=st.getPropertyValue('--scope-grid').trim()||'rgba(110,160,255,.16)';
+    var cb=st.getPropertyValue('--scope-blue').trim()||'#5B9BFF';
+    var ca=st.getPropertyValue('--scope-amber').trim()||'#F2B544';
+    function size(){
+      var d=Math.min(window.devicePixelRatio||1,2), r=cv.getBoundingClientRect();
+      w=r.width;h=r.height;cv.width=Math.round(w*d);cv.height=Math.round(h*d);ctx.setTransform(d,0,0,d,0,0);
+    }
+    function trace(color,y0,amp,cycles,ph,k){
+      ctx.beginPath();
+      for(var x=0;x<=w;x+=2){
+        var u=x/w, a=2*Math.PI*cycles*u+ph;
+        var y=y0-amp*(Math.sin(a)+k*Math.sin(3*a)/3);
+        if(x===0)ctx.moveTo(x,y);else ctx.lineTo(x,y);
+      }
+      ctx.shadowColor=color;ctx.shadowBlur=10;ctx.strokeStyle=color;ctx.lineWidth=2;ctx.stroke();ctx.shadowBlur=0;
+    }
+    function draw(){
+      ctx.clearRect(0,0,w,h);
+      ctx.strokeStyle=grid;ctx.lineWidth=1;ctx.beginPath();
+      var dx=w/12,dy=h/4,i,x,y;
+      for(i=0;i<=12;i++){x=Math.round(i*dx)+.5;ctx.moveTo(x,0);ctx.lineTo(x,h)}
+      for(i=0;i<=4;i++){y=Math.round(i*dy)+.5;ctx.moveTo(0,y);ctx.lineTo(w,y)}
+      ctx.stroke();
+      trace(cb,h*.36,h*.17,3,t*2.2,0.95);
+      trace(ca,h*.72,h*.15,5,-t*3.1+1,0);
+    }
+    function loop(ts){raf=null;if(!vis)return;t=ts/1000;draw();raf=requestAnimationFrame(loop)}
+    size();draw();
+    if('ResizeObserver' in window){new ResizeObserver(function(){size();draw()}).observe(cv)}
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){
+        vis=es[0].isIntersecting;
+        if(vis&&!reduce.matches&&!raf)raf=requestAnimationFrame(loop);
+      }).observe(cv);
+    }
+    if(!reduce.matches&&!raf)raf=requestAnimationFrame(loop);
+  })();
+
+  /* ---------- utilidades ---------- */
+  function eng(v,u){
+    var P=[[1e6,'M'],[1e3,'k'],[1,''],[1e-3,'m'],[1e-6,'µ'],[1e-9,'n'],[1e-12,'p']];
+    var a=Math.abs(v),p=P[P.length-1];
+    for(var i=0;i<P.length;i++){if(a>=P[i][0]*0.9995){p=P[i];break}}
+    return Number((v/p[0]).toPrecision(3))+' '+p[1]+u;
+  }
+  function lg(x){return Number(Math.pow(10,+x).toPrecision(2))}
+  function f1(n){return n.toFixed(2)}
+
+  /* ---------- amplificador no inversor ---------- */
+  (function(){
+    var r1=$('oa-r1'),rf=$('oa-rf'),svg=$('oa-svg');
+    var L=46,R=430,PW=R-L,MID=100,K=88/14,RAIL=12,VIN=1;
+    function upd(){
+      var R1=lg(r1.value),Rf=lg(rf.value),Av=1+Rf/R1;
+      $('oa-r1v').textContent=eng(R1,'Ω');$('oa-rfv').textContent=eng(Rf,'Ω');
+      $('oa-av').textContent=Number(Av.toPrecision(3));
+      $('oa-db').textContent=(20*Math.log10(Av)).toFixed(1);
+      var vo=Math.min(Av*VIN,RAIL);
+      $('oa-vo').textContent=Number(vo.toPrecision(3))+' V';
+      $('oa-note').textContent=Av*VIN>RAIL?'Saturada: la salida se recorta en ±12 V (alimentación de ejemplo).':'';
+      var pin=[],pout=[],N=160,i,x,s;
+      for(i=0;i<=N;i++){
+        x=L+PW*i/N;s=Math.sin(2*2*Math.PI*i/N)*VIN;
+        pin.push(f1(x)+','+f1(MID-s*K));
+        pout.push(f1(x)+','+f1(MID-Math.max(-RAIL,Math.min(RAIL,Av*s))*K));
+      }
+      var g='',v;
+      [12,6,0,-6,-12].forEach(function(v){
+        var y=MID-v*K;
+        g+='<line class="'+(v===0?'zero':'gl')+'" x1="'+L+'" x2="'+R+'" y1="'+y+'" y2="'+y+'"/>';
+        g+='<text class="ax" x="'+(L-6)+'" y="'+(y+3)+'" text-anchor="end">'+(v>0?'+':v<0?'−':'')+Math.abs(v)+' V</text>';
+      });
+      g+='<line class="rail" x1="'+L+'" x2="'+R+'" y1="'+(MID-RAIL*K)+'" y2="'+(MID-RAIL*K)+'"/>';
+      g+='<line class="rail" x1="'+L+'" x2="'+R+'" y1="'+(MID+RAIL*K)+'" y2="'+(MID+RAIL*K)+'"/>';
+      g+='<polyline class="tr-in" points="'+pin.join(' ')+'"/>';
+      g+='<polyline class="tr-out" points="'+pout.join(' ')+'"/>';
+      g+='<text class="lg" x="'+(L+6)+'" y="196">Entrada 1 Vp</text><text class="lg" x="'+(L+110)+'" y="196" style="fill:var(--ai)">Salida</text>';
+      svg.innerHTML=g;
+    }
+    r1.addEventListener('input',upd);rf.addEventListener('input',upd);upd();
+  })();
+
+  /* ---------- filtro RC ---------- */
+  (function(){
+    var rs=$('fl-r'),cs=$('fl-c'),svg=$('fl-svg');
+    var L=44,R=428,PW=R-L,T=12,B=182,PH=B-T,DEC=7;
+    function X(f){return L+PW*Math.log10(f)/DEC}
+    function Y(db){return T+PH*(5-db)/45}
+    function upd(){
+      var Rv=lg(rs.value),Cv=lg(cs.value),fc=1/(2*Math.PI*Rv*Cv);
+      $('fl-rv').textContent=eng(Rv,'Ω');$('fl-cv').textContent=eng(Cv,'F');
+      $('fl-fc').textContent=eng(fc,'Hz');
+      var g='',pts=[],i,f,db;
+      [0,-10,-20,-30,-40].forEach(function(d){
+        g+='<line class="'+(d===0?'zero':'gl')+'" x1="'+L+'" x2="'+R+'" y1="'+Y(d)+'" y2="'+Y(d)+'"/>';
+        g+='<text class="ax" x="'+(L-6)+'" y="'+(Y(d)+3)+'" text-anchor="end">'+(d<0?'−':'')+Math.abs(d)+'</text>';
+      });
+      var lab=['1','10','100','1k','10k','100k','1M','10M'];
+      for(i=0;i<=DEC;i++){
+        var x=L+PW*i/DEC;
+        g+='<line class="gl" x1="'+x+'" x2="'+x+'" y1="'+T+'" y2="'+B+'"/>';
+        g+='<text class="ax" x="'+x+'" y="'+(B+14)+'" text-anchor="middle">'+lab[i]+'</text>';
+      }
+      g+='<text class="ax" x="'+R+'" y="'+(B+28)+'" text-anchor="end">frecuencia (Hz)</text>';
+      g+='<text class="ax" x="'+L+'" y="'+(T-2)+'" text-anchor="start">dB</text>';
+      for(i=0;i<=200;i++){
+        f=Math.pow(10,DEC*i/200);db=-10*Math.log10(1+Math.pow(f/fc,2));
+        pts.push(f1(X(f))+','+f1(Y(Math.max(db,-45))));
+      }
+      g+='<polyline class="tr-out" points="'+pts.join(' ')+'"/>';
+      var cx=X(fc),cy=Y(-3.01);
+      g+='<line class="mk" x1="'+cx+'" x2="'+cx+'" y1="'+T+'" y2="'+B+'"/>';
+      g+='<circle class="dot" cx="'+cx+'" cy="'+cy+'" r="4.5"/>';
+      var right=cx>L+PW*0.62;
+      g+='<text class="lg" x="'+(right?cx-8:cx+8)+'" y="'+(cy-8)+'" text-anchor="'+(right?'end':'start')+'">fc = '+eng(fc,'Hz')+' (−3 dB)</text>';
+      svg.innerHTML=g;
+    }
+    rs.addEventListener('input',upd);cs.addEventListener('input',upd);upd();
+  })();
+})();
+</script>
+
+</body></html>
